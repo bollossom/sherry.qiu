@@ -18,6 +18,7 @@ Hi! This is Xuerui Qiu. I'm currently a second-year Ph.D student at the Institue
 - **AI4S:** Neuromorphic computing, Biological explainability.
 
 ## News
+- **[Mar. 2026]** One paper about foundation model is accepted by TMLR.
 - **[Jan. 2026]** Two paper about unify multimodal models is accepted by ICLR 2026.
 - **[Dec. 2025]** One paper about large language model quantization and sparsity is accepted by National Science Review (NSR).
 - **[Sep. 2025]** One paper about text-to-video generation model is accepted by NeurIPS 2025.

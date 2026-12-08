@@ -1,0 +1,8 @@
+{% assign entry = include.work %}
+<div class="work-links">
+  {% if entry.paper %}<a href="{{ entry.paper | escape }}">Paper</a>{% endif %}
+  {% if entry.page %}<a href="{{ entry.page | escape }}">Project</a>{% endif %}
+  {% if entry.code %}<a href="{{ entry.code | escape }}">Code</a>{% endif %}
+  {% if entry.models %}<a href="{{ entry.models | escape }}">Models</a>{% endif %}
+  {% if entry.bibtex %}<a href="{{ entry.bibtex | escape }}">BibTeX</a>{% endif %}
+</div>

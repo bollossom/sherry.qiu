@@ -1,117 +1,177 @@
 main:
-  - title: "UniFace: Fine-grained Face Understanding and Generation with Unified Multimodal Models"
-    authors: Junzhe Li, Xuerui Qiu, Linrui Xu, Liya Guo, Delin Qu, Tingting Long, Chun Fan, Ming Li
-    conference_short: ICLR
-    conference: The International Conference on Learning Representations <strong>(ICLR)</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2503.08120?
-    code: https://arxiv.org/pdf/2503.08120?
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:xAgcrwyAFd4J:scholar.google.com/&output=citation&scisdr=Cn3RubAjEIvR675tBLE:AHkA5jQAAAAAaXtrHLFmoYc8w7tpLdLsNFqFS1s&scisig=AHkA5jQAAAAAaXtrHPWeJEd-XFTMgYHAPWFAzks&scisf=4&ct=citation&cd=-1&hl=zh-CN&scfhb=1
-    image: ./assets/img/uniface.png
-    
-  - title: "Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images"
-    authors: JiaKui Hu, Shanshan Zhao, Qing-Guo Chen, Xuerui Qiu, Jialun Liu, Zhao Xu, Weihua Luo, Kaifu Zhang, Yanye Lu
-    conference_short: ICLR
-    conference: The International Conference on Learning Representations <strong>(ICLR)</strong>, 2026.
-    pdf: https://arxiv.org/abs/2511.07222
-    code: https://arxiv.org/abs/2511.07222
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:xAgcrwyAFd4J:scholar.google.com/&output=citation&scisdr=Cn3RubAjEIvR675tBLE:AHkA5jQAAAAAaXtrHLFmoYc8w7tpLdLsNFqFS1s&scisig=AHkA5jQAAAAAaXtrHPWeJEd-XFTMgYHAPWFAzks&scisf=4&ct=citation&cd=-1&hl=zh-CN&scfhb=1
-    image: ./assets/img/omni-view.png
+  - title: "HYDRA: Representation Harmonized Tokenization for Multimodal Generation and Understanding"
+    name: "HYDRA"
+    authors: "Xuerui Qiu, Yutao Cui, Guozhen Zhang, Junzhe Li, Yaqi Zhao, Xiao Zhang, Yang Li, Songtao Liu, Miles Yang, Yu Shi, Zhao Zhong, Liefeng Bo"
+    year: 2026
+    venue: "NeurIPS 2026"
+    role: "First author"
+    featured: true
+    summary: "HYDRA uses one visual tokenizer for image understanding and generation, preserving image structure while extracting semantic features."
+    contribution: "I worked on visual representation design and three-stage training for the 7B model."
+    image: "/assets/img/hydra-training.png"
+    image_width: 1938
+    image_height: 998
+    alt: "HYDRA architecture with a shared visual tokenizer and separate text and image heads"
+    paper: "https://openreview.net/forum?id=sNTc0XTEDc"
+    page: "https://bollossom.github.io/HYDRA/"
+    code: "https://github.com/Tencent-Hunyuan/HYDRA"
+    models: "https://huggingface.co/Xuerui123/HYdra"
 
-  - title: "Neuromorphic Spike-based Large Language Model"
-    authors: Han Xu*, Xuerui Qiu*, Yunhui Xu*, Mohammed E Elbtity*, Peng Zhou*, Yang Tian, Rui-Jie Zhu et al, and Bo Xu, Guoqi Li (*equal contribution)
-    conference_short: NSR
-    conference: National Science Review <strong>(NSR)</strong>, 2025.
-    pdf: https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwaf551/8365570
-    code: https://github.com/bollossom/QSD-Transformer
-    bibtex: https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwaf551/8365570
-    image: ./assets/img/nsr.png
+  - title: "HYDRA-X: Native Unified Multimodal Models with Holistic Visual Tokenizers"
+    name: "HYDRA-X"
+    authors: "Guozhen Zhang, Xuerui Qiu, Yutao Cui, Tianhui Song, Changlin Li, Junzhe Li, Tao Huang, Xiao Zhang, Yang Li, Miles Yang, Zhao Zhong, Liefeng Bo, Limin Wang"
+    year: 2026
+    venue: "NeurIPS 2026"
+    role: "Co-first author"
+    featured: true
+    summary: "HYDRA-X extends shared visual tokenization to images and video through hierarchical temporal compression."
+    contribution: "I built a pipeline that selects and deduplicates keyframes from long videos to produce interleaved multi-image training examples."
+    paper: "https://arxiv.org/abs/2606.13289"
+
+  - title: "FocusVTC: Efficient and High-Performance Visual Text Compression with Adaptive Resolution"
+    name: "FocusVTC"
+    authors: "FangZhi Zhong, Xuerui Qiu, Yuqi Pan, Ya Liu, Shaowei Gu, Bo Xu, Guoqi Li"
+    year: 2026
+    venue: "arXiv preprint · 2026"
+    role: "Co-first author"
+    featured: true
+    summary: "FocusVTC reads a low-resolution overview of a long document and zooms in on evidence relevant to the question."
+    contribution: "I contributed to the work on evidence localization and long-document reasoning."
+    image: "/assets/img/focusvtc-overview.png"
+    image_width: 1600
+    image_height: 736
+    alt: "FocusVTC overview showing low-resolution pages and a high-resolution crop of the relevant evidence"
+    paper: "https://arxiv.org/abs/2609.36651"
+    code: "https://github.com/fangzhi-zhong/FoucsVTC"
+    models: "https://huggingface.co/zfz04/FocusVTC"
+
+  - title: "SpikingBrain2.0: Brain-Inspired Foundation Models for Efficient Long-Context and Cross-Platform Inference"
+    name: "SpikingBrain Series"
+    authors: "Yuqi Pan, Jinghao Zhuang, Yupeng Feng, Fangzhi Zhong, Siyu Ding, Xuerui Qiu, Shaowei Gu, Bohan Sun, Zhiyong Qin, Yibo Zhong, Lingtao Ouyang, Zehao Liu, Yuhong Chou, Shurong Wang, Anjie Hu, Han Xu, Bo Xu, Guoqi Li"
+    year: 2026
+    venue: "arXiv preprint · 2026"
+    role: "Contributor"
+    featured: true
+    summary: "SpikingBrain 2.0 combines block-sparse and sparse linear attention for efficient long-context language and vision-language models."
+    contribution: "I worked on training and evaluating the 5B vision-language model."
+    paper: "https://arxiv.org/abs/2604.22575"
+    code: "https://github.com/BICLab/SpikingBrain2.0"
+
+  - title: "SpikingBrain: Spiking Brain-inspired Large Models"
+    authors: "Yuqi Pan, Yupeng Feng, Jinghao Zhuang, Siyu Ding, Han Xu, Zehao Liu, Bohan Sun, Yuhong Chou, Xuerui Qiu, Anlin Deng, Anjie Hu, Shurong Wang, Peng Zhou, Man Yao, Jibin Wu, Jian Yang, Guoliang Sun, Bo Xu, Guoqi Li"
+    year: 2026
+    venue: "TMLR 2026"
+    paper: "https://openreview.net/pdf?id=PNLShc0C6q"
+    code: "https://github.com/BICLab/SpikingBrain-7B"
+
+  - title: "SVL: Empowering Spiking Neural Networks for Efficient 3D Open-World Understanding"
+    authors: "Xuerui Qiu, Shaowei Gu, Peixi Wu, Jiakui Hu, Yaozhi Wen, Yuqi Pan, Xinhao Luo, Bo Xu, Guoqi Li"
+    year: 2026
+    venue: "ICML 2026 · Spotlight"
+    role: "First author"
+    paper: "https://proceedings.mlr.press/v306/qiu26g.html"
+    code: "https://github.com/bollossom/SVL"
+
+  - title: "LoopViT: Scaling Visual ARC with Looped Transformers"
+    authors: "Wen-Jie Shu, Xuerui Qiu, Rui-Jie Zhu, Harold Haodong Chen, Yexin Liu, Harry Yang"
+    year: 2026
+    venue: "Findings of EMNLP 2026"
+    paper: "https://aclanthology.org/2026.findings-emnlp.1005/"
+    code: "https://github.com/WenjieShu/LoopViT"
+    bibtex: "https://aclanthology.org/2026.findings-emnlp.1005.bib"
+
+  - title: "UniF²ace: Fine-grained Face Understanding and Generation with Unified Multimodal Models"
+    authors: "Junzhe Li, Sifan Zhou, Liya Guo, Xuerui Qiu, Linrui Xu, Delin Qu, Tingting Long, Chun Fan, Hehe Fan, Jun Liu, Ming Li, Shuicheng Yan"
+    year: 2026
+    venue: "ICLR 2026"
+    paper: "https://arxiv.org/abs/2503.08120"
+    code: "https://github.com/tulvgengenr/UniF2ace"
+
+  - title: "Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images"
+    authors: "JiaKui Hu, Shanshan Zhao, Qing-Guo Chen, Xuerui Qiu, Jialun Liu, Zhao Xu, Weihua Luo, Kaifu Zhang, Yanye Lu"
+    year: 2026
+    venue: "ICLR 2026"
+    paper: "https://arxiv.org/abs/2511.07222"
+    code: "https://github.com/ATH-MaaS/Omni-View"
+
+  - title: "Neuromorphic spike-based large language model"
+    authors: "Han Xu*, Xuerui Qiu*, Yunhui Xu*, Mohammed E Elbtity*, Peng Zhou*, Yang Tian, Rui-Jie Zhu et al, and Bo Xu, Guoqi Li (*equal contribution)"
+    year: 2026
+    venue: "National Science Review 2026"
+    paper: "https://academic.oup.com/nsr/article/13/4/nwaf551/8365570"
+    role: "Co-first author"
 
   - title: "Safe-Sora: Safe Text-to-Video Generation via Graphical Watermarking"
-    authors: Zihan Su, Xuerui Qiu, Hongbin Xu, Tangyu Jiang, Jun-hao Zhuang, Chun Yuan, Ming Li, Shengfeng He, Fei Yu  
-    conference_short: NeurIPS 
-    conference: The  Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2505.12667
-    code: https://github.com/bollossom/QSD-Transformer
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:ZxSRurNS16wJ:scholar.google.com/&output=citation&scisdr=ClHHhBmBEKLd3CAc70A:AFWwaeYAAAAAZ5ca90CzWH4aSf3monUgLbX9L7s&scisig=AFWwaeYAAAAAZ5ca96F1elWThZf2alM8Y5eHHaE&scisf=4&ct=citation&cd=-1&hl=zh-CN
-    image: ./assets/img/safesora.jpg
+    authors: "Zihan Su, Xuerui Qiu, Hongbin Xu, Tangyu Jiang, Jun-hao Zhuang, Chun Yuan, Ming Li, Shengfeng He, Fei Yu"
+    year: 2025
+    venue: "NeurIPS 2025"
+    paper: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e5eaf67f3405be58cd12848a89cd8ace-Abstract-Conference.html"
+    code: "https://github.com/Zihan-Su/Safe-Sora"
 
   - title: "WMarkGPT: Watermarked Image Understanding via Multimodal Large Language Models"
-    authors: Songbai Tan, Xuerui Qiu, Yao Shu, Gang Xu, Linrui Xu, Xiangyu Xu, Huiping Zhuang, Ming Li, Fei Richard Yu   
-    conference_short: ICML 
-    conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2025.
-    pdf: https://openreview.net/forum?id=HjVhSL76GM
-    code: https://github.com/bollossom/QSD-Transformer
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:ZxSRurNS16wJ:scholar.google.com/&output=citation&scisdr=ClHHhBmBEKLd3CAc70A:AFWwaeYAAAAAZ5ca90CzWH4aSf3monUgLbX9L7s&scisig=AFWwaeYAAAAAZ5ca96F1elWThZf2alM8Y5eHHaE&scisf=4&ct=citation&cd=-1&hl=zh-CN
-    image: ./assets/img/WMarkGPT.jpg
+    authors: "Songbai Tan, Xuerui Qiu, Yao Shu, Gang Xu, Linrui Xu, Xiangyu Xu, Huiping Zhuang, Ming Li, Fei Richard Yu"
+    year: 2025
+    venue: "ICML 2025"
+    paper: "https://proceedings.mlr.press/v267/tan25f.html"
+    code: "https://github.com/TanSongBai/WMarkGPT"
 
-  - title: Quantized Spike-driven Transformer
-    authors: Xuerui Qiu, Jieyuan Zhang, Wenjie Wei, Honglin Cao, Junsheng Guo, Rui-Jie Zhu, Yimeng Shan, Yang Yang, Malu Zhang, Haizhou Li  
-    conference_short: ICLR 
-    conference: The International Conference on Learning Representations <strong>(ICLR)</strong>, 2025.
-    pdf: https://openreview.net/forum?id=5J9B7Sb8rO
-    code: https://github.com/bollossom/QSD-Transformer
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:ZxSRurNS16wJ:scholar.google.com/&output=citation&scisdr=ClHHhBmBEKLd3CAc70A:AFWwaeYAAAAAZ5ca90CzWH4aSf3monUgLbX9L7s&scisig=AFWwaeYAAAAAZ5ca96F1elWThZf2alM8Y5eHHaE&scisf=4&ct=citation&cd=-1&hl=zh-CN
-    image: ./assets/img/qsd.jpg
-    
-  - title: Scaling Spike-driven Transformer with Efficient Spike Firing Approximation Training
-    authors: Man Yao*, Xuerui Qiu*, Tianxiang Hu, Jiakui Hu, Yuhong Chou, Keyu Tian, Jianxing Liao, Luziwei Leng, Bo Xu, Guoqi Li (*equal contribution)
-    conference_short: TPAMI
-    conference: IEEE Transactions on Pattern Analysis and Machine Intelligence <strong>(TPAMI)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2411.16061
-    code: https://github.com/BICLab/Spike-Driven-Transformer-V3
-    bibtex: https://www.computer.org/csdl/journal/tp/5555/01/10848017/23FewtOFG0w
-    image: ./assets/img/v3.jpg
-    # notes: Early Accept
-    
-  - title: Efficient 3D Recognition with Event-driven Spike Sparse Convolution
-    authors: Xuerui Qiu, Man Yao, Jieyuan Zhang, Yuhong Chou, Ning Qiao, Shibo Zhou, Bo Xu, Guoqi Li
-    conference_short: AAAI
-    conference: Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2412.07360 
-    code: https://github.com/bollossom/E-3DSNN/ 
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:EWskUQCRM_8J:scholar.google.com/&output=citation&scisdr=ClEgWbYlEKLd3NYicQ8:AFWwaeYAAAAAZ2EkaQ_8Ehs785oQcjNYVdQUDVQ&scisig=AFWwaeYAAAAAZ2EkaZ-wju-oz3EKddCLyoVgvjE&scisf=4&ct=citation&cd=-1&hl=zh-CN&scfhb=1
-    image: ./assets/img/e3dsnn.png
-    # notes: Early Accept
-    
-  - title: Advancing Spiking Neural Networks towards Multiscale Spatiotemporal Interaction Learning
-    authors: Yimeng Shan, Malu Zhang, Rui-jie Zhu, Xuerui Qiu, Jason K Eshraghian, Haicheng Qu
-    conference_short: AAAI
-    conference: Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, 2025.
-    pdf: https://ojs.aaai.org/index.php/AAAI/article/view/32141
-    code: https://github.com/bollossom/E-3DSNN/ 
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:BJrjp8cWlw8J:scholar.google.com/&output=citation&scisdr=ClFrJRhVEKLd06PkQqo:AFWwaeYAAAAAaBTiWqqWNBfVanWmwi2q253gcNM&scisig=AFWwaeYAAAAAaBTiWvvWZ-awQRacuXmonrxRX6M&scisf=4&ct=citation&cd=-1&hl=zh-CN&scfhb=1
-    image: ./assets/img/ASNN.jpg
-    # notes: Early Accept
+  - title: "Quantized Spike-driven Transformer"
+    authors: "Xuerui Qiu, Jieyuan Zhang, Wenjie Wei, Honglin Cao, Junsheng Guo, Rui-Jie Zhu, Yimeng Shan, Yang Yang, Malu Zhang, Haizhou Li"
+    year: 2025
+    venue: "ICLR 2025"
+    paper: "https://openreview.net/forum?id=5J9B7Sb8rO"
+    code: "https://github.com/bollossom/QSD-Transformer"
+    role: "First author"
 
-  - title: High-Performance Temporal Reversible Spiking Neural Networks with O(L) Training Memory and O(1) Inference Cost
-    authors: JiaKui Hu*, Man Yao*, Xuerui Qiu, Yuhong Chou, Yuxuan Cai, Ning Qiao, Yonghong Tian, Bo Xu, Guoqi Li (*equal contribution)
-    conference_short: ICML
-    conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2024.
-    pdf: https://openreview.net/forum?id=s4h6nyjM9H 
-    code: https://github.com/BICLab/T-RevSNN 
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:C2pVvrMuTv4J:scholar.google.com/&output=citation&scisdr=ClHHhBmBEKLd3NYh6cU:AFWwaeYAAAAAZ2En8cWKe-w63RoNq_yHNfe3GhA&scisig=AFWwaeYAAAAAZ2En8dPbJ07C8nAvf0LiPuB2iAs&scisf=4&ct=citation&cd=-1&hl=zh-CN&scfhb=1
-    notes: Spotlight
-    image: ./assets/img/trevsnn.png
+  - title: "Scaling Spike-driven Transformer with Efficient Spike Firing Approximation Training"
+    authors: "Man Yao*, Xuerui Qiu*, Tianxiang Hu, Jiakui Hu, Yuhong Chou, Keyu Tian, Jianxing Liao, Luziwei Leng, Bo Xu, Guoqi Li (*equal contribution)"
+    year: 2025
+    venue: "TPAMI 2025"
+    paper: "https://arxiv.org/pdf/2411.16061"
+    code: "https://github.com/BICLab/Spike-Driven-Transformer-V3"
+    role: "Co-first author"
 
-  - title: Exploring the Trade-off Between Adversarial Robustness and Accuracy in Spiking Neural Networks via Randomized Smoothing Coding
-    authors: Keming Wu, Man Yao, Yuhong Chou, Xuerui Qiu, Rui Yang, Bo Xu, Guoqi Li
-    conference_short: ACM-MM
-    conference: ACM International Conference on Multimedia <strong>(ACM-MM)</strong>, 2024.
-    pdf: https://dl.acm.org/doi/abs/10.1145/3664647.3680639
-    code: https://github.com/KemingWu/RSC-SNN 
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:pXbJbc7GZMgJ:scholar.google.com/&output=citation&scisdr=ClEgWbYlEKLd3NY14k4:AFWwaeYAAAAAZ2Ez-k7XRd_uE2QIjcTkQeQSIeA&scisig=AFWwaeYAAAAAZ2Ez-pwrpabepM6j0LL1vwAMegY&scisf=4&ct=citation&cd=-1&hl=zh-CN&scfhb=1
-    image: ./assets/img/rsc.png
+  - title: "Efficient 3D Recognition with Event-driven Spike Sparse Convolution"
+    authors: "Xuerui Qiu, Man Yao, Jieyuan Zhang, Yuhong Chou, Ning Qiao, Shibo Zhou, Bo Xu, Guoqi Li"
+    year: 2025
+    venue: "AAAI 2025"
+    paper: "https://arxiv.org/pdf/2412.07360"
+    code: "https://github.com/bollossom/E-3DSNN/"
+    role: "First author"
 
-  - title: Gated Attention Coding for Training High-performance and Efficient Spiking Neural Networks
-    authors: Xuerui Qiu, Rui-Jie Zhu, Yuhong Chou, Zhaorui Wang, Liang-jian Deng, Guoqi Li
-    conference_short: AAAI
-    conference: Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, 2024.
-    pdf: https://ojs.aaai.org/index.php/AAAI/article/view/27816 
-    code: https://github.com/bollossom/GAC 
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:JFd_5U1cUDUJ:scholar.google.com/&output=citation&scisdr=ClHHhBmBEKLd3NYuaLk:AFWwaeYAAAAAZ2EocLmdtj5ZWAWwAMFqQiYzcus&scisig=AFWwaeYAAAAAZ2EocOvawi29bQdP8riSmusH9WQ&scisf=4&ct=citation&cd=-1&hl=zh-CN&scfhb=1 
-    image: ./assets/img/gac.png
+  - title: "Advancing Spiking Neural Networks towards Multiscale Spatiotemporal Interaction Learning"
+    authors: "Yimeng Shan, Malu Zhang, Rui-jie Zhu, Xuerui Qiu, Jason K Eshraghian, Haicheng Qu"
+    year: 2025
+    venue: "AAAI 2025"
+    paper: "https://ojs.aaai.org/index.php/AAAI/article/view/32141"
+    code: "https://github.com/YmShan/SMA-AZO"
 
-    
+  - title: "High-Performance Temporal Reversible Spiking Neural Networks with O(L) Training Memory and O(1) Inference Cost"
+    authors: "JiaKui Hu*, Man Yao*, Xuerui Qiu, Yuhong Chou, Yuxuan Cai, Ning Qiao, Yonghong Tian, Bo Xu, Guoqi Li (*equal contribution)"
+    year: 2024
+    venue: "ICML 2024 · Spotlight"
+    paper: "https://openreview.net/forum?id=s4h6nyjM9H"
+    code: "https://github.com/BICLab/T-RevSNN"
 
+  - title: "Exploring the Trade-off Between Adversarial Robustness and Accuracy in Spiking Neural Networks via Randomized Smoothing Coding"
+    authors: "Keming Wu, Man Yao, Yuhong Chou, Xuerui Qiu, Rui Yang, Bo Xu, Guoqi Li"
+    year: 2024
+    venue: "ACM-MM 2024"
+    paper: "https://dl.acm.org/doi/abs/10.1145/3664647.3680639"
+    code: "https://github.com/KemingWu/RSC-SNN"
 
-    
+  - title: "Gated Attention Coding for Training High-performance and Efficient Spiking Neural Networks"
+    authors: "Xuerui Qiu, Rui-Jie Zhu, Yuhong Chou, Zhaorui Wang, Liang-jian Deng, Guoqi Li"
+    year: 2024
+    venue: "AAAI 2024"
+    paper: "https://ojs.aaai.org/index.php/AAAI/article/view/27816"
+    code: "https://github.com/bollossom/GAC"
+    role: "First author"
+
+  - title: "VTSNN: a virtual temporal spiking neural network"
+    authors: "Xue-Rui Qiu, Zhao-Rui Wang, Zheng Luan, Rui-Jie Zhu, Xiao Wu, Ma-Lu Zhang, Liang-Jian Deng"
+    year: 2023
+    venue: "Frontiers in Neuroscience 2023"
+    role: "Co-first author"
+    paper: "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1091097/full"
+    code: "https://github.com/bollossom/VTSNN"

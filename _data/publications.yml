@@ -42,7 +42,7 @@ main:
     venue: "arXiv preprint · 2026"
     role: "Co-first author"
     featured: true
-    featured_order: 1
+    featured_order: 3
     summary: "FocusVTC retrieves high-resolution evidence from a low-resolution overview and scores 87.4 on RULER v1 with 2.9× input compression, including tool observations."
     contribution: "I contributed to the work on evidence localization and long-document reasoning."
     image: "/assets/img/focusvtc-overview.png"
@@ -60,7 +60,7 @@ main:
     venue: "arXiv preprint · 2026"
     role: "Contributor"
     featured: true
-    featured_order: 3
+    featured_order: 1
     summary: "SpikingBrain 2.0 combines block-sparse and sparse linear attention for efficient long-context language and vision-language models."
     contribution: "I worked on training and evaluating the 5B vision-language model."
     image: "/assets/img/spikingbrain2-architecture.png"

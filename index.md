@@ -28,4 +28,4 @@ My research focuses on **multimodal understanding** and **efficient architecture
 
 ## Academic Service
 
-Reviewer for NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, and IEEE TNNLS.
+Reviewer for NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, IJCV, and IEEE TNNLS.

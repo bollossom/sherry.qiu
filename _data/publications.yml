@@ -63,6 +63,10 @@ main:
     featured_order: 3
     summary: "SpikingBrain 2.0 combines block-sparse and sparse linear attention for efficient long-context language and vision-language models."
     contribution: "I worked on training and evaluating the 5B vision-language model."
+    image: "/assets/img/spikingbrain2-architecture.png"
+    image_width: 1640
+    image_height: 880
+    alt: "SpikingBrain 2.0 paper Figure 1 showing the model architecture, MoBA block-sparse attention, and SSE sparse linear attention"
     paper: "https://arxiv.org/abs/2604.22575"
     code: "https://github.com/BICLab/SpikingBrain2.0"
 

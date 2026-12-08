@@ -1,14 +1,16 @@
 <div class="featured-research" role="region" aria-labelledby="selected-research">
   <h2 id="selected-research">Selected Research</h2>
-  {% assign featured = site.data.publications.main | where: "featured", true %}
+  {% assign featured = site.data.publications.main | where: "featured", true | sort: "featured_order" %}
   {% for work in featured %}
-  <article class="research-card{% if forloop.first %} research-lead{% endif %}">
+  <article class="research-card{% if work.image %} research-illustrated{% endif %}">
     <div class="work-meta">{{ work.venue | escape }} · {{ work.role | escape }}</div>
     <h3><a href="{{ work.page | default: work.paper | escape }}">{{ work.name | escape }}</a></h3>
     <p>{{ work.summary | escape }} {{ work.contribution | escape }}</p>
     {% include publication-links.html work=work %}
     {% if work.image %}
-    <img class="research-figure" src="{{ work.image | relative_url }}" alt="{{ work.alt | escape }}" width="{{ work.image_width }}" height="{{ work.image_height }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+    <a class="research-figure-link" href="{{ work.image | relative_url }}" aria-label="Open full-size {{ work.name | escape }} figure">
+      <img class="research-figure" src="{{ work.image | relative_url }}" alt="{{ work.alt | escape }}" width="{{ work.image_width }}" height="{{ work.image_height }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+    </a>
     {% endif %}
   </article>
   {% endfor %}

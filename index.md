@@ -5,7 +5,7 @@ layout: homepage
 
 I am a Ph.D. student jointly trained at the Institute of Automation, Chinese Academy of Sciences (CASIA), and Zhongguancun Academy, advised by [Guoqi Li](https://casialiguoqi.github.io/) and [Jingdong Wang](https://jingdongwang2017.github.io/).
 
-I work on **native multimodal foundation models** for image and video understanding and generation, and **efficient architectures** for long-context reasoning.
+My research focuses on **multimodal understanding** and **efficient architectures for long-context reasoning**. I study how models read images, videos, and documents, and how shared visual tokenizers can support both understanding and generation.
 
 {% include featured-research.html %}
 
@@ -17,7 +17,7 @@ I work on **native multimodal foundation models** for image and video understand
 
 ## Education
 
-- **CASIA & Zhongguancun Academy** · Ph.D., 2024–present (expected 2028)
+- **CASIA & Zhongguancun Academy** · Ph.D., 2024–present (expected 2029)
 - **University of Electronic Science and Technology of China** · Bachelor's degree, 2024
 
 ## Honors & Awards

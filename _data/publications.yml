@@ -6,7 +6,8 @@ main:
     venue: "NeurIPS 2026"
     role: "First author"
     featured: true
-    summary: "HYDRA uses one visual tokenizer for image understanding and generation, preserving image structure while extracting semantic features."
+    featured_order: 4
+    summary: "HYDRA uses a shared visual tokenizer to preserve image structure and extract semantics for visual question answering and text recognition."
     contribution: "I worked on visual representation design and three-stage training for the 7B model."
     image: "/assets/img/hydra-training.png"
     image_width: 1938
@@ -24,9 +25,15 @@ main:
     venue: "NeurIPS 2026"
     role: "Co-first author"
     featured: true
-    summary: "HYDRA-X extends shared visual tokenization to images and video through hierarchical temporal compression."
+    featured_order: 5
+    summary: "HYDRA-X compresses video tokens and distills image and video teachers into one visual tokenizer, reaching 86.5% on ChartQA and 60.0% on Video-MME without subtitles."
     contribution: "I built a pipeline that selects and deduplicates keyframes from long videos to produce interleaved multi-image training examples."
+    image: "/assets/img/hydra-x-distillation.png"
+    image_width: 1840
+    image_height: 337
+    alt: "HYDRA-X paper Figure 3 showing how image and video teachers supervise the tokenizer after temporal compression"
     paper: "https://arxiv.org/abs/2606.13289"
+    poster: "https://neurips.cc/virtual/2026/loc/sydney/poster/155676"
 
   - title: "FocusVTC: Efficient and High-Performance Visual Text Compression with Adaptive Resolution"
     name: "FocusVTC"
@@ -35,7 +42,8 @@ main:
     venue: "arXiv preprint · 2026"
     role: "Co-first author"
     featured: true
-    summary: "FocusVTC reads a low-resolution overview of a long document and zooms in on evidence relevant to the question."
+    featured_order: 1
+    summary: "FocusVTC retrieves high-resolution evidence from a low-resolution overview and scores 87.4 on RULER v1 with 2.9× input compression, including tool observations."
     contribution: "I contributed to the work on evidence localization and long-document reasoning."
     image: "/assets/img/focusvtc-overview.png"
     image_width: 1600
@@ -52,6 +60,7 @@ main:
     venue: "arXiv preprint · 2026"
     role: "Contributor"
     featured: true
+    featured_order: 3
     summary: "SpikingBrain 2.0 combines block-sparse and sparse linear attention for efficient long-context language and vision-language models."
     contribution: "I worked on training and evaluating the 5B vision-language model."
     paper: "https://arxiv.org/abs/2604.22575"
@@ -73,9 +82,15 @@ main:
     code: "https://github.com/bollossom/SVL"
 
   - title: "LoopViT: Scaling Visual ARC with Looped Transformers"
+    name: "LoopViT"
     authors: "Wen-Jie Shu, Xuerui Qiu, Rui-Jie Zhu, Harold Haodong Chen, Yexin Liu, Harry Yang"
     year: 2026
     venue: "Findings of EMNLP 2026"
+    role: "Second author"
+    featured: true
+    featured_order: 2
+    summary: "LoopViT reuses a visual reasoning block across multiple steps and stops when its predictions stabilize."
+    contribution: "Our 18M model reaches 65.8% accuracy on ARC-AGI-1 with test-time training."
     paper: "https://aclanthology.org/2026.findings-emnlp.1005/"
     code: "https://github.com/WenjieShu/LoopViT"
     bibtex: "https://aclanthology.org/2026.findings-emnlp.1005.bib"

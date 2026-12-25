@@ -6,7 +6,7 @@ main:
     venue: "ICLR 2027"
     role: "First author"
     featured: true
-    featured_order: 3
+    featured_order: 1
     summary: "HyLin uses linear attention to compress visual context while keeping exact attention over earlier text tokens. It retains full attention across both modalities in the 25% of layers most sensitive to approximation."
     contribution: "At 64K tokens, HyLin-7B speeds up prefill by 2.1× and decoding by 3.6× compared with Qwen2.5-VL-7B, using just 29% of its peak GPU memory."
     image: "/assets/img/hylin-overview.png"
@@ -22,7 +22,7 @@ main:
     venue: "NeurIPS 2026"
     role: "First author"
     featured: true
-    featured_order: 4
+    featured_order: 2
     summary: "HYDRA uses a shared visual tokenizer to preserve image structure and extract semantics for visual question answering and text recognition."
     contribution: "I worked on visual representation design and three-stage training for the 7B model."
     image: "/assets/img/hydra-training.png"
@@ -41,7 +41,7 @@ main:
     venue: "NeurIPS 2026"
     role: "Co-first author"
     featured: true
-    featured_order: 5
+    featured_order: 3
     summary: "HYDRA-X compresses video tokens and distills image and video teachers into one visual tokenizer, reaching 86.5% on ChartQA and 60.0% on Video-MME without subtitles."
     contribution: "I built a pipeline that selects and deduplicates keyframes from long videos to produce interleaved multi-image training examples."
     image: "/assets/img/hydra-x-distillation.png"
@@ -58,7 +58,7 @@ main:
     venue: "arXiv preprint · 2026"
     role: "Contributor"
     featured: true
-    featured_order: 1
+    featured_order: 5
     summary: "SpikingBrain 2.0 combines block-sparse and sparse linear attention for efficient long-context language and vision-language models."
     contribution: "I worked on training and evaluating the 5B vision-language model."
     image: "/assets/img/spikingbrain2-architecture.png"
@@ -90,7 +90,7 @@ main:
     venue: "Findings of EMNLP 2026"
     role: "Second author"
     featured: true
-    featured_order: 2
+    featured_order: 4
     summary: "LoopViT reuses a visual reasoning block across multiple steps and stops when its predictions stabilize."
     contribution: "Our 18M model reaches 65.8% accuracy on ARC-AGI-1 with test-time training."
     paper: "https://aclanthology.org/2026.findings-emnlp.1005/"

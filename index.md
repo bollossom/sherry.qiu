@@ -11,6 +11,7 @@ My research focuses on **multimodal understanding** and **efficient architecture
 
 ## Recent Updates
 
+- **ICLR 2027** · [HyLin](https://arxiv.org/abs/2612.41283) was accepted.
 - **NeurIPS 2026** · HYDRA and HYDRA-X were accepted.
 - **EMNLP 2026 Findings** · LoopViT appeared in the proceedings.
 - **ICML 2026** · SVL was selected for a Spotlight presentation.

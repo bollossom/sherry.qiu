@@ -1,4 +1,20 @@
 main:
+  - title: "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models"
+    name: "HyLin"
+    authors: "Xuerui Qiu*, FangZhi Zhong*, Shaowei Gu, Jianing Liu, JiaKui Hu, Jiabo Tong, Anjie Hu, Yitong Duan, Bo Xu, Guoqi Li (*equal contribution)"
+    year: 2027
+    venue: "ICLR 2027"
+    role: "First author"
+    featured: true
+    featured_order: 3
+    summary: "HyLin uses linear attention to compress visual context while keeping exact attention over earlier text tokens. It retains full attention across both modalities in the 25% of layers most sensitive to approximation."
+    contribution: "At 64K tokens, HyLin-7B speeds up prefill by 2.1× and decoding by 3.6× compared with Qwen2.5-VL-7B, using just 29% of its peak GPU memory."
+    image: "/assets/img/hylin-overview.png"
+    image_width: 1800
+    image_height: 1151
+    alt: "HyLin routes visual and text queries through separate attention paths in 21 layers and retains full attention in 7 layers."
+    paper: "https://arxiv.org/abs/2612.41283"
+
   - title: "HYDRA: Representation Harmonized Tokenization for Multimodal Generation and Understanding"
     name: "HYDRA"
     authors: "Xuerui Qiu, Yutao Cui, Guozhen Zhang, Junzhe Li, Yaqi Zhao, Xiao Zhang, Yang Li, Songtao Liu, Miles Yang, Yu Shi, Zhao Zhong, Liefeng Bo"
@@ -34,24 +50,6 @@ main:
     alt: "HYDRA-X paper Figure 3 showing how image and video teachers supervise the tokenizer after temporal compression"
     paper: "https://arxiv.org/abs/2606.13289"
     poster: "https://neurips.cc/virtual/2026/loc/sydney/poster/155676"
-
-  - title: "FocusVTC: Efficient and High-Performance Visual Text Compression with Adaptive Resolution"
-    name: "FocusVTC"
-    authors: "FangZhi Zhong, Xuerui Qiu, Yuqi Pan, Ya Liu, Shaowei Gu, Bo Xu, Guoqi Li"
-    year: 2026
-    venue: "arXiv preprint · 2026"
-    role: "Co-first author"
-    featured: true
-    featured_order: 3
-    summary: "FocusVTC retrieves high-resolution evidence from a low-resolution overview and scores 87.4 on RULER v1 with 2.9× input compression, including tool observations."
-    contribution: "I contributed to the work on evidence localization and long-document reasoning."
-    image: "/assets/img/focusvtc-overview.png"
-    image_width: 1600
-    image_height: 736
-    alt: "FocusVTC overview showing low-resolution pages and a high-resolution crop of the relevant evidence"
-    paper: "https://arxiv.org/abs/2609.36651"
-    code: "https://github.com/fangzhi-zhong/FoucsVTC"
-    models: "https://huggingface.co/zfz04/FocusVTC"
 
   - title: "SpikingBrain2.0: Brain-Inspired Foundation Models for Efficient Long-Context and Cross-Platform Inference"
     name: "SpikingBrain Series"
